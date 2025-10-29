@@ -1,0 +1,97 @@
+apiVersion: v2
+name: zebra-sdlc-rollup
+version: __VERSION__
+description: A fixed release of all zebra services
+maintainers:
+  - name: Andi Hyson
+    email: andi.hyson@dotmatics.com
+dependencies:
+  - name: zebra-fe-store
+    version: 0.2.9-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-fe-app-shell
+    version: 0.3.0-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-fe-shell-navigation
+    version: 0.3.2-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-svc-ingress-context
+    version: 0.1.1-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-svc-module
+    version: 0.1.0-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: zebra-fe-module-system-settings
+    version: 0.3.9-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: zebra-keycloak
+    version: 0.2.1-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: zebra-openpolicyagent
+    version: 0.3.2-release-25-11-0-6137-1
+    repository: '@helm-virtual'
+  - name: zebra-svc-system-settings
+    version: 0.2.1-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: zebra-fe-module-user-settings
+    version: 0.0.1-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: datacore-svc-backend
+    version: 1.17.0-release-25-11-0-18908747502-1-f69ead16
+    repository: '@helm-virtual'
+  - name: sciplat-svc-audit
+    version: 0.1.0-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-svc-api-key
+    version: 0.1.0-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-svc-realm-manager
+    version: 0.1.4-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-svc-authz
+    version: 0.2.0-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-svc-databricks-manager
+    version: 0.3.0-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-fe-luma-admin-shell
+    version: 0.0.2-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: sciplat-fe-module-luma-admin
+    version: 0.3.12-release-25-11-0-6085-1
+    repository: '@helm-virtual'
+  - name: datacore-frontend
+    version: 1.17.0-release-25-11-0-18783409791-1-59345cdb
+    repository: '@helm-virtual'
+  - name: luma-registration
+    version: 0.0.1-release-25-11-0-4295-1
+    repository: '@helm-virtual'
+  - name: luma-mixologist-backend
+    version: 0.9.0-release-25-11-0-4995-1
+    repository: '@helm-virtual'
+  - name: bioglyph-fe
+    version: 0.0.1-release-25-11-0-f5aceb09
+    repository: '@helm-virtual'
+  - name: luma-svc-if-module
+    version: 0.0.1-release-25-11-0-711-1
+    repository: '@helm-virtual'
+  - name: luma-ops-application-resources
+    version: 0.1.0-release-25-10-0-482b512d
+    repository: '@helm-virtual'
+  - name: luma-app-observer
+    version: 0.0.1-release-25-09-0-37-1
+    repository: '@helm-virtual'
+  - name: luma-agent
+    version: 0.0.2-release-25-11-0-237-1
+    repository: '@helm-virtual'
+    condition: luma-agent.enabled
+  - name: app-service
+    version: 1.16.0-release-25-10-0-17916668849-1-67174428
+    repository: '@helm-virtual'
+    condition: app-service.enabled
+  - name: luma-ontology
+    version: 0.0.1-release-25-11-0-94-1
+    repository: '@helm-virtual'
+  - name: luma-app-library
+    version: 1.0.0-release-25-11-0-45-1
+    repository: '@helm-virtual'
