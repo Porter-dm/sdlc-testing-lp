@@ -7,7 +7,7 @@ maintainers:
     email: andi.hyson@dotmatics.com
 dependencies:
   - name: zebra-fe-store
-    version: 0.2.9-release-25-11-0-6085-2
+    version: 0.2.9-release-25-11-0-6085-3
     repository: '@helm-virtual'
   - name: sciplat-fe-app-shell
     version: 0.3.0-release-25-11-0-6085-1
