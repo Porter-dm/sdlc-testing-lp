@@ -13,10 +13,10 @@ dependencies:
     version: 0.3.1-release-25-12-0-6085-1
     repository: '@helm-virtual'
   - name: sciplat-fe-shell-navigation
-    version: 0.3.2-release-25-11-0-6085-1
+    version: 0.3.3-release-25-12-0-6085-2
     repository: '@helm-virtual'
   - name: sciplat-svc-ingress-context
-    version: 0.1.1-release-25-11-0-6085-1
+    version: 0.1.2-release-25-12-0-6085-3
     repository: '@helm-virtual'
   - name: sciplat-svc-module
     version: 0.1.0-release-25-11-0-6085-1
