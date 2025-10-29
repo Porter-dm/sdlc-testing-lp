@@ -7,10 +7,10 @@ maintainers:
     email: andi.hyson@dotmatics.com
 dependencies:
   - name: zebra-fe-store
-    version: 0.2.9-release-25-11-0-6085-3
+    version: 0.3.0-release-25-12-0-6085-1
     repository: '@helm-virtual'
   - name: sciplat-fe-app-shell
-    version: 0.3.0-release-25-11-0-6085-1
+    version: 0.3.1-release-25-12-0-6085-1
     repository: '@helm-virtual'
   - name: sciplat-fe-shell-navigation
     version: 0.3.2-release-25-11-0-6085-1
@@ -52,7 +52,7 @@ dependencies:
     version: 0.2.0-release-25-11-0-6085-1
     repository: '@helm-virtual'
   - name: sciplat-svc-databricks-manager
-    version: 0.3.0-release-25-11-0-6085-1
+    version: 0.3.1-release-25-12-0-6085-1
     repository: '@helm-virtual'
   - name: sciplat-fe-luma-admin-shell
     version: 0.0.2-release-25-11-0-6085-1
